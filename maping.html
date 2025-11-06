@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head> </head>
+  <body>
+    <h1>आइए जावास्क्रिप्ट में मैपिंग करें</h1>
+    <p id="value"></p>
+    <script>
+      var numbers = [7, 14, 21, 27, 35, 42, 49, 56, 63, 70];
+
+      function Myfunction(num) {
+        return num * 67;
+      }
+
+      var ar = numbers.map(Myfunction);
+      document.getElementById("value").innerHTML = ar;
+    </script>
+  </body>
+</html>

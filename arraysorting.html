@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <style>
+      body {
+        background-color: aqua;
+        text-align: center;
+      }
+
+      h1 {
+        color: rgb(255, 230, 88);
+      }
+
+      button {
+        color: rgb(255, 255, 255);
+        background-color: cornflowerblue;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Javasrcipt SORTING!!</h1>
+    <button onclick="a()">Assecding</button>
+    <button onclick="d()">Dessecding</button>
+    <p id="result"></p>
+    <script>
+      var points = [
+        1, 5, 10, 15, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95,
+        100,
+      ];
+      document.getElementById("result").innerHTML = points;
+      function a() {
+        points.sort(function (a, b) {
+          return a - b;
+        });
+        document.getElementById("result").innerHTML = points;
+      }
+
+      function d() {
+        points.sort(function (a, b) {
+          return b - a;
+        });
+        document.getElementById("result").innerHTML = points;
+      }
+    </script>
+  </body>
+</html>
